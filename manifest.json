@@ -1,0 +1,12 @@
+{
+  "slug": "markdown-lint",
+  "title": "Markdown Lint",
+  "stack": "Node",
+  "description": "Check Markdown documents for skipped heading levels, multiple H1s, broken link syntax, long lines and unbalanced code fences.",
+  "features": "- Heading level sequence validation\n- Detects empty or malformed link targets\n- Flags trailing whitespace and overlong lines\n- Checks fenced code block balance",
+  "usage": "Analyze a file or stdin (text or JSON):\n\n```bash\nnode cli.js sample.txt\nnode cli.js - --json < input.txt\nnode cli.js sample.txt --strict\n```\n\nExit code is `1` in `--strict` mode when a `high` severity finding is present, otherwise `0`.",
+  "cliHelp": "node cli.js <path|-> [--json] [--strict] [--max-lines N]",
+  "engineApi": "import { analyze, formatText, formatJson } from \"./src/core.js\";\n\nconst report = analyze(sampleText);\nconsole.log(formatText(report));\nconsole.log(formatJson(report));",
+  "inputPlaceholder": "Paste Markdown here…",
+  "example": "# Title\n\n### Skipped level\n\n[good](https://example.com) [empty]()   \n\n```js\nconsole.log(1);\n```\n"
+}
