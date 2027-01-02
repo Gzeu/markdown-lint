@@ -1,0 +1,64 @@
+{
+  "tool": "markdown-lint",
+  "version": "1.0.0",
+  "summary": "Linted 10 lines with 3 findings.",
+  "metrics": {
+    "lines": 10,
+    "headings": 1,
+    "findings": 3,
+    "bytes": 96,
+    "checksum": "116163bc",
+    "score": 63,
+    "grade": "C",
+    "high": 1,
+    "warn": 1,
+    "info": 1
+  },
+  "score": 63,
+  "grade": "C",
+  "counts": {
+    "high": 1,
+    "warn": 1,
+    "info": 1
+  },
+  "items": [
+    {
+      "id": "SKIPPED_HEADING",
+      "level": "warn",
+      "where": "line 3",
+      "message": "Heading jumps from H1 to H3"
+    },
+    {
+      "id": "EMPTY_LINK",
+      "level": "high",
+      "where": "line 5",
+      "message": "Empty link target"
+    },
+    {
+      "id": "TRAILING_SPACE",
+      "level": "info",
+      "where": "line 5",
+      "message": "Trailing whitespace"
+    }
+  ],
+  "rules": [
+    {
+      "id": "SKIPPED_HEADING",
+      "level": "warn",
+      "message": "Heading jumps from H1 to H3",
+      "fix": "Review line 3 and align it with the documented SKIPPED_HEADING rule."
+    },
+    {
+      "id": "EMPTY_LINK",
+      "level": "high",
+      "message": "Empty link target",
+      "fix": "Review line 5 and align it with the documented EMPTY_LINK rule."
+    },
+    {
+      "id": "TRAILING_SPACE",
+      "level": "info",
+      "message": "Trailing whitespace",
+      "fix": "Review line 5 and align it with the documented TRAILING_SPACE rule."
+    }
+  ]
+}
